@@ -392,11 +392,11 @@ The project is organized into three development sprints:
 
 **Project Schedule:** [Schedule](https://github.com/salah-dex/aesd-final-project/wiki/Project-Schedule)
 
-**GitHub Repository:** [Pending repository creation]
+**GitHub Repository:** [GitHub Repository](https://github.com/salah-dex/aesd-final-project)
 
-**GitHub Projects Board:** [Pending board creation]
+**GitHub Projects Board:** [GitHub Projects Board](https://github.com/users/salah-dex/projects/6)
 
-**GitHub Issues:** [Pending issue creation]
+**GitHub Issues:** [Issues](https://github.com/users/salah-dex/projects/6)
 
 ---
 
