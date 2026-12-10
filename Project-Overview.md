@@ -390,7 +390,7 @@ The project is organized into three development sprints:
 | Sprint 3 | Testing, Reliability and Delivery | 12 hours |
 | **Total** | | **36 hours** |
 
-**Project [Schedule](https://github.com/salah-dex/aesd-final-project/wiki/Project-Schedule):** [Schedule](Schedule)
+**Project Schedule:** [Schedule](https://github.com/salah-dex/aesd-final-project/wiki/Project-Schedule)
 
 **GitHub Repository:** [Pending repository creation]
 
